@@ -1,4 +1,0 @@
-# Sample Blog Post
-
-Testing
-
