@@ -1,0 +1,79 @@
+baseURL = "https://agenticfoma.org/"
+title = "The Agentic Foma"
+theme = "PaperMod"
+
+[params]
+  defaultTheme = "auto"   # or "light" / "dark"
+  disableThemeToggle = false
+  showDropdown = true
+  mainSections = ["posts"]
+
+  showShareButtons = true
+  shareButtons = [
+    "linkedin",
+    "twitter",
+    "facebook",
+    "whatsapp",
+    "reddit",
+    "telegram"
+  ]
+
+  [params.homeInfoParams]
+    Title   = ""
+    Content = """"""
+
+[params.search]
+  enabled = true
+  provider = "lunr"
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[pagination]
+  pagerSize = 999
+  
+  
+[params.giscus]
+  repo = "michaelreid-agenticfoma/agenticfoma-site"
+  repoID = "R_kgDOPlGJFw"
+  category = "General"
+  categoryID = "DIC_kwDOPlGJF84CuqKd"
+  mapping = "pathname"
+  reactionsEnabled = "1"
+  emitMetadata = "0"
+  inputPosition = "bottom"
+  theme = "preferred_color_scheme"
+  lang = "en"
+
+[menu]
+  [[menu.main]]
+    name = "Home"
+    url  = "/"
+    weight = 1
+
+  [[menu.main]]
+    name = "Book"
+    url  = "/book/"
+    weight = 2
+    identifier = "book"
+
+  [[menu.main]]
+    name = "Foma Files"
+    url  = "/fomafiles/"
+    weight = 3
+    identifier = "fomafiles"
+
+  [[menu.main]]
+    name = "About"
+    url  = "/about/"
+    weight = 4
+
+  [[menu.main]]
+    name = "Posts"
+    url  = "/posts/"
+    weight = 5
+
+  [[menu.main]]
+    name = "Search"
+    url  = "/search/"
+    weight = 6
